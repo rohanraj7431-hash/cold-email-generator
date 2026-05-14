@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Sparkles, Send, Copy, RefreshCw, User, Building, Briefcase, Zap } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:8001' : '/api';
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:8000/api' : '/api';
 
 function App() {
   const [formData, setFormData] = useState({
